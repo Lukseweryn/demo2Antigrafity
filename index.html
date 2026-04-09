@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Łukasz Seweryn - Portfolio</title>
+    <meta name="description" content="Portfolio Łukasza Seweryna, programisty i twórcy nowoczesnych rozwiązań webowych.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">ŁS</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">O mnie</a></li>
+            <li><a href="#projects">Projekty</a></li>
+            <li><a href="#contact">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Łukasz Seweryn</h1>
+            <p class="subtitle">Software Developer | Twórca Rozwiązań | Innowator</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn primary">Zobacz Projekty</a>
+                <a href="#contact" class="btn secondary">Napisz do mnie</a>
+            </div>
+        </div>
+        <div class="background-elements">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="section-content">
+            <h2 class="section-title">O mnie</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Cześć! Jestem Łukasz. Pasjonuję się tworzeniem nowoczesnych, szybkich i estetycznych aplikacji webowych.</p>
+                    <p>Skupiam się na dostarczaniu rozwiązań, które nie tylko działają bezbłędnie, ale również oferują świetne doświadczenia użytkownika (UX).</p>
+                    <ul class="skills-list">
+                        <li>HTML5 & CSS3</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>React / Vue</li>
+                        <li>Node.js</li>
+                        <li>UI/UX Design</li>
+                    </ul>
+                </div>
+                <div class="about-visual">
+                    <div class="glass-card">
+                        <div class="code-snippet">
+                            <code>
+                                <span class="keyword">const</span> <span class="variable">developer</span> = {<br>
+                                &nbsp;&nbsp;name: <span class="string">'Łukasz Seweryn'</span>,<br>
+                                &nbsp;&nbsp;passions: [<span class="string">'Coding'</span>, <span class="string">'Design'</span>, <span class="string">'Learning'</span>],<br>
+                                &nbsp;&nbsp;solveProblem: <span class="keyword">function</span>() {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">return</span> <span class="string">'Elegant Solution'</span>;<br>
+                                &nbsp;&nbsp;}<br>
+                                };
+                            </code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="section-content">
+            <h2 class="section-title">Wybrane Projekty</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image gradient-1"></div>
+                    <div class="project-info">
+                        <h3>Aplikacja E-commerce</h3>
+                        <p>Nowoczesny sklep internetowy zbudowany z naciskiem na wydajność i konwersję.</p>
+                        <div class="tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>Stripe</span>
+                        </div>
+                        <a href="https://github.com" target="_blank" class="btn-sm">Zobacz Kod</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image gradient-2"></div>
+                    <div class="project-info">
+                        <h3>Dashboard Analityczny</h3>
+                        <p>Zaawansowany panel do wizualizacji danych w czasie rzeczywistym i raportowania.</p>
+                        <div class="tags">
+                            <span>Vue.js</span>
+                            <span>Tailwind</span>
+                            <span>D3.js</span>
+                        </div>
+                        <a href="https://github.com" target="_blank" class="btn-sm">Zobacz Kod</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image gradient-3"></div>
+                    <div class="project-info">
+                        <h3>Korporacyjna Strona WWW</h3>
+                        <p>Szybka pod względem SEO, wielojęzyczna strona korporacyjna dla firmy z branży IT.</p>
+                        <div class="tags">
+                            <span>Next.js</span>
+                            <span>TypeScript</span>
+                            <span>Framer Motion</span>
+                        </div>
+                        <a href="https://github.com" target="_blank" class="btn-sm">Zobacz Kod</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="section-content text-center">
+            <h2 class="section-title">Kontakt</h2>
+            <p style="color: var(--text-muted); margin-bottom: 2rem;">Jesteś zainteresowany współpracą lub masz pytania? Śmiało napisz do mnie!</p>
+            <div class="contact-links">
+                <a href="mailto:kontakt@twojemail.pl" class="contact-card">
+                    <div class="icon">✉️</div>
+                    <span>Email</span>
+                </a>
+                <a href="https://github.com" target="_blank" class="contact-card">
+                    <div class="icon">💻</div>
+                    <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="contact-card">
+                    <div class="icon">🔗</div>
+                    <span>LinkedIn</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Łukasz Seweryn. Hosting zapewniony przez <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
